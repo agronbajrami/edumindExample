@@ -1,0 +1,1 @@
+# edumindExample
